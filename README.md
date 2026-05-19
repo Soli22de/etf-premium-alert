@@ -62,3 +62,7 @@ uv run alert.py --json
 - 数据源 `fund_etf_spot_em()` 已验证（含 IOPV + 折溢价字段）
 - 12 只重点关注 ETF
 - 三级预警（info/warning/danger）
+
+---
+
+*Part of the [quant-research-log](https://github.com/Soli22de/quant-research-log) project family. 协作指南: [COLLABORATION.md](https://github.com/Soli22de/quant-research-log/blob/main/COLLABORATION.md)*
